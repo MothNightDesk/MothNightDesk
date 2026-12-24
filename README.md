@@ -15,5 +15,5 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 
 ### Links
 - Studio Hub: [mothnightdesk.github.io](https://mothnightdesk.github.io)
-- itch.io: [moth-nightdesk.itch.io](https://moth-nightdesk.itch.io)
+- itch.io: [moth-night-desk.itch.io](https://moth-night-desk.itch.io)
 - Mail: `moth.nightdesk@gmail.com`
