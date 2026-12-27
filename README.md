@@ -20,7 +20,7 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 
 ### Music, Art & Field Notes
 - **Night Desk Tapes** — 12-track original nocturnal lo-fi collection playable on the studio cassette deck
-- **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Four original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*)
+- **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Five original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*)
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Illustrated nocturnal notebooks from Cape Kiri & Lanternwood
 
 ### Links
