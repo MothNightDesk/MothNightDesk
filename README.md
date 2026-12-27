@@ -4,7 +4,8 @@
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now (12 Interactive Exhibits)
+### On the Desk Right Now (13 Interactive Exhibits)
+- **Kiri Line** — Ten handcrafted nocturnal coastal mail-railway puzzles with brass turnout switches, semaphore signals, wooden trestle bridges, mailbags, and procedural train soundscapes
 - **Driftlight** — Nocturnal lantern-stream toy with flowing canal physics, basalt stepping stones, washi/lotus/origami paper lanterns, and procedural brook & koto chimes
 - **Windbell** — Nocturnal veranda eaves wind-chime & rain-drop studio with glass furin, brass tubes, porcelain cups, cedar woodblocks, and Japanese nocturnal scales
 - **Tidepool** — Bioluminescent coastal rockpool cellular automaton sandbox with basalt, sand, seawater, growing kelp, moon-salt, embers, and electric-cyan *Noctiluca* plankton
