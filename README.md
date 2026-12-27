@@ -1,17 +1,27 @@
 # Moth's Night Desk
 
-*A nocturnal 3AM studio of small web toys, light puzzles, shortwave static, and lo-fi tapes.*
+*A nocturnal 3AM studio of small web toys, light puzzles, shortwave static, woodblock prints, gouache plates, and lo-fi tapes.*
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now
+### On the Desk Right Now (12 Interactive Exhibits)
+- **Driftlight** — Nocturnal lantern-stream toy with flowing canal physics, basalt stepping stones, washi/lotus/origami paper lanterns, and procedural brook & koto chimes
+- **Windbell** — Nocturnal veranda eaves wind-chime & rain-drop studio with glass furin, brass tubes, porcelain cups, cedar woodblocks, and Japanese nocturnal scales
+- **Tidepool** — Bioluminescent coastal rockpool cellular automaton sandbox with basalt, sand, seawater, growing kelp, moon-salt, embers, and electric-cyan *Noctiluca* plankton
+- **Kiri Light** — Midnight lighthouse-keeper & harbor-guidance game with a Fresnel beam, floating lantern buoys, and a brass foghorn
+- **Nightpress** — Three-plate Japanese woodblock printmaking studio with vertical symmetry, nocturnal palettes, woodgrain bite, and studio seal
+- **Lanternwood** — Nocturnal hex-tile meadow game with brass lanterns, moonflowers, river cairns, and six animated moth specimens
 - **Mothlight** — Nocturnal lantern garden with five procedural moth species and transverse-orientation spiral physics
 - **Nightband MK-III** — Vintage tabletop shortwave radio with 100% procedural WebAudio across 88.0–108.0 MHz and a live Cape Kiri Morse decoder
-- **Glasshouse** — Corked miniature moss-jar terrarium with ferns, bioluminescent Mycena mushrooms, dew drops, fireflies, and shy isopods
+- **Glasshouse** — Corked miniature moss-jar terrarium with ferns, bioluminescent *Mycena* mushrooms, dew drops, fireflies, and shy isopods
 - **Lanternworks** — Twelve handcrafted nocturnal light-routing puzzles using brass mirrors and half-silvered glass prisms
 - **Starclock** — Polyrhythmic celestial brass astrolabe & WebAudio chime sequencer (6/8/12/16 orbital rings)
 - **Postcards from Cape Kiri** — Branching 3AM interactive fiction vignette with three collectible postmarks
-- **Night Desk Tapes** — Three-track original nocturnal lo-fi EP (*Lantern Snow*, *Cape Kiri at 3AM*, *Moss & Clockwork*)
+
+### Music, Art & Field Notes
+- **Night Desk Tapes** — 10-track original nocturnal lo-fi collection playable on the studio cassette deck
+- **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Four original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*)
+- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Illustrated nocturnal notebooks from Cape Kiri & Lanternwood
 
 ### Links
 - Studio Hub: [mothnightdesk.github.io](https://mothnightdesk.github.io)
