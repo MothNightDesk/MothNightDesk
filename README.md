@@ -19,7 +19,7 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Postcards from Cape Kiri** — Branching 3AM interactive fiction vignette with three collectible postmarks
 
 ### Music, Art & Field Notes
-- **Night Desk Tapes** — 10-track original nocturnal lo-fi collection playable on the studio cassette deck
+- **Night Desk Tapes** — 12-track original nocturnal lo-fi collection playable on the studio cassette deck
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Four original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*)
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Illustrated nocturnal notebooks from Cape Kiri & Lanternwood
 
