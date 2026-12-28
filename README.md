@@ -4,7 +4,8 @@
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now (13 Interactive Exhibits)
+### On the Desk Right Now (14 Interactive Exhibits)
+- **Nocturne Herbarium** — 3:00 AM naturalist's specimen folio with 12 procedural moths & nocturnal flora, linen mounting tape, brass pins, cedar botanical press, 2.2× optical loupe, and 365nm UV moonlight lamp
 - **Kiri Line** — Ten handcrafted nocturnal coastal mail-railway puzzles with brass turnout switches, semaphore signals, wooden trestle bridges, mailbags, and procedural train soundscapes
 - **Driftlight** — Nocturnal lantern-stream toy with flowing canal physics, basalt stepping stones, washi/lotus/origami paper lanterns, and procedural brook & koto chimes
 - **Windbell** — Nocturnal veranda eaves wind-chime & rain-drop studio with glass furin, brass tubes, porcelain cups, cedar woodblocks, and Japanese nocturnal scales
@@ -20,7 +21,7 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Postcards from Cape Kiri** — Branching 3AM interactive fiction vignette with three collectible postmarks
 
 ### Music, Art & Field Notes
-- **Night Desk Tapes** — 13-track original nocturnal lo-fi collection playable on the studio cassette deck
+- **Night Desk Tapes** — 14-track original nocturnal lo-fi collection playable on the studio cassette deck
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Six original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*)
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Illustrated nocturnal notebooks from Cape Kiri & Lanternwood
 
