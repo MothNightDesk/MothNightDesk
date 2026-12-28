@@ -4,7 +4,8 @@
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now (14 Interactive Exhibits)
+### On the Desk Right Now (15 Interactive Exhibits)
+- **Kiri Telegraph** — 3:00 AM brass straight-key Morse telegraph & coastal shutter signal lamp with live embossed ticker tape, 8 coastal night watch dispatches, auto-keyer, and stamped telegram PNG export
 - **Nocturne Herbarium** — 3:00 AM naturalist's specimen folio with 12 procedural moths & nocturnal flora, linen mounting tape, brass pins, cedar botanical press, 2.2× optical loupe, and 365nm UV moonlight lamp
 - **Kiri Line** — Ten handcrafted nocturnal coastal mail-railway puzzles with brass turnout switches, semaphore signals, wooden trestle bridges, mailbags, and procedural train soundscapes
 - **Driftlight** — Nocturnal lantern-stream toy with flowing canal physics, basalt stepping stones, washi/lotus/origami paper lanterns, and procedural brook & koto chimes
