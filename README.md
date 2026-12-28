@@ -22,9 +22,9 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Postcards from Cape Kiri** — Branching 3AM interactive fiction vignette with three collectible postmarks
 
 ### World Map, Music, Art & Field Notes
-- **[Cape Kiri Night Atlas](https://mothnightdesk.github.io/atlas/)** — Interactive 3:00 AM nautical & topographic woodcut map connecting all 15 exhibits, 6 gouache plate viewpoints, the Kiri Line mail train, Cape Kiri Canal lanterns, and companion Night Desk Tapes
+- **[Cape Kiri Night Atlas](https://mothnightdesk.github.io/atlas/)** — Interactive 3:00 AM nautical & topographic woodcut map connecting all 15 exhibits, 7 gouache plate viewpoints, the Kiri Line mail train, Cape Kiri Canal lanterns, and companion Night Desk Tapes
 - **Night Desk Tapes** — 15-track original nocturnal lo-fi collection playable on the studio cassette deck
-- **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Six original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*)
+- **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Seven original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*)
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Illustrated nocturnal notebooks from Cape Kiri & Lanternwood
 
 ### Links
