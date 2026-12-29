@@ -25,9 +25,9 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **[Cape Kiri Night Atlas](https://mothnightdesk.github.io/atlas/)** — Interactive 3:00 AM nautical & topographic woodcut map connecting all exhibits, 8 gouache plate viewpoints, the Kiri Line mail train, Cape Kiri Canal lanterns, and companion Night Desk Tapes
 - **[Cape Kiri Casebook](https://mothnightdesk.github.io/casebook/)** — Interactive 3:00 AM detective investigation desk (*Case No. 03: The Unaddressed Parcel*) with 5 physical exhibits, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW audition & decoder, 94.8 MHz relay clip, and exportable Case Dossier PNG
 - **[Nightglass](https://mothnightdesk.github.io/nightglass/)** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and listen to procedural rain & distant foghorn
-- **Night Desk Tapes** — 15-track original nocturnal lo-fi collection playable on the studio cassette deck
+- **Night Desk Tapes** — 16-track original nocturnal lo-fi collection (two 8-track sides) playable on the studio cassette deck
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Eight original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*, *The Botanical Pressing Table*)
-- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Illustrated nocturnal notebooks from Cape Kiri & Lanternwood
+- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Six illustrated nocturnal notebooks from Cape Kiri & Lanternwood
 
 ### Links
 - Studio Hub: [mothnightdesk.github.io](https://mothnightdesk.github.io)
