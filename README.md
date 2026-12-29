@@ -4,7 +4,10 @@
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now (15 Interactive Exhibits)
+### On the Desk Right Now (18 Interactive Exhibits)
+- **Kiri Box** — 3:00 AM 15-tine brass-comb & punched paper-strip music box with a tactile hand-crank, clockwork auto-scroll, 4 Cape Kiri rolls, 4 interchangeable scales, procedural steel-tine synthesis, and archival strip PNG export
+- **Nightglass** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and sound the distant foghorn
+- **Cape Kiri Casebook** — Interactive 3:00 AM detective investigation desk (*Case No. 03: The Unaddressed Parcel*) with 5 physical exhibits, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW audition & decoder, 94.8 MHz relay clip, and exportable Case Dossier PNG
 - **Kiri Telegraph** — 3:00 AM brass straight-key Morse telegraph & coastal shutter signal lamp with live embossed ticker tape, 8 coastal night watch dispatches, auto-keyer, and stamped telegram PNG export
 - **Nocturne Herbarium** — 3:00 AM naturalist's specimen folio with 12 procedural moths & nocturnal flora, linen mounting tape, brass pins, cedar botanical press, 2.2× optical loupe, and 365nm UV moonlight lamp
 - **Kiri Line** — Ten handcrafted nocturnal coastal mail-railway puzzles with brass turnout switches, semaphore signals, wooden trestle bridges, mailbags, and procedural train soundscapes
