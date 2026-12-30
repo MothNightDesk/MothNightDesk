@@ -4,10 +4,11 @@
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now (18 Interactive Exhibits)
+### On the Desk Right Now (19 Interactive Exhibits)
+- **Kiri Bell** — New Year's Eve *Joya no Kane* cliffside bronze *bonshō* belfry overlooking Cape Kiri Strait — pull back the cedar striker beam for authentic slow-beating *unari* resonance, release 108 rising sky lanterns toward First Light of 2027, switch between 4 bell tunings, and export a stamped Bell Postcard PNG
 - **Kiri Box** — 3:00 AM 15-tine brass-comb & punched paper-strip music box with a tactile hand-crank, clockwork auto-scroll, 4 Cape Kiri rolls, 4 interchangeable scales, procedural steel-tine synthesis, and archival strip PNG export
 - **Nightglass** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and sound the distant foghorn
-- **Cape Kiri Casebook** — Interactive 3:00 AM multi-case detective desk (*Case No. 03: The Unaddressed Parcel* & *Case No. 04: The Stopped Tide-Clock*) with 5 physical exhibits per case, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW & acoustic decoders, and exportable Case Dossier PNGs
+- **Cape Kiri Casebook** — Interactive 3:00 AM 3-case detective anthology (*Case No. 03: The Unaddressed Parcel*, *Case No. 04: The Stopped Tide-Clock*, & New Year's Eve *Case No. 05: The Missing 108th Chime*) with 5 physical exhibits per case, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW & acoustic decoders, and exportable Case Dossier PNGs
 - **Kiri Telegraph** — 3:00 AM brass straight-key Morse telegraph & coastal shutter signal lamp with live embossed ticker tape, 8 coastal night watch dispatches, auto-keyer, and stamped telegram PNG export
 - **Nocturne Herbarium** — 3:00 AM naturalist's specimen folio with 12 procedural moths & nocturnal flora, linen mounting tape, brass pins, cedar botanical press, 2.2× optical loupe, and 365nm UV moonlight lamp
 - **Kiri Line** — Ten handcrafted nocturnal coastal mail-railway puzzles with brass turnout switches, semaphore signals, wooden trestle bridges, mailbags, and procedural train soundscapes
@@ -25,10 +26,10 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Postcards from Cape Kiri** — Branching 3AM interactive fiction vignette with three collectible postmarks
 
 ### World Map, Casebook, Shader, Music, Art & Field Notes
-- **[Cape Kiri Night Atlas](https://mothnightdesk.github.io/atlas/)** — Interactive 3:00 AM nautical & topographic woodcut map connecting all 18 exhibits, 9 gouache plate viewpoints, the Kiri Line mail train, Cape Kiri Canal lanterns, and companion Night Desk Tapes
-- **[Cape Kiri Casebook](https://mothnightdesk.github.io/casebook/)** — Interactive 3:00 AM multi-case detective desk (*Case No. 03: The Unaddressed Parcel* & *Case No. 04: The Stopped Tide-Clock*) with 5 physical exhibits per case, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW & acoustic decoders, and exportable Case Dossier PNGs
+- **[Cape Kiri Night Atlas](https://mothnightdesk.github.io/atlas/)** — Interactive 3:00 AM nautical & topographic woodcut map connecting all 19 exhibits, 9 gouache plate viewpoints, the Kiri Line mail train, Cape Kiri Canal lanterns, and companion Night Desk Tapes
+- **[Cape Kiri Casebook](https://mothnightdesk.github.io/casebook/)** — Interactive 3:00 AM 3-case detective anthology (*Case No. 03: The Unaddressed Parcel*, *Case No. 04: The Stopped Tide-Clock*, & *Case No. 05: The Missing 108th Chime*) with 5 physical exhibits per case, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW & acoustic decoders, and exportable Case Dossier PNGs
 - **[Nightglass](https://mothnightdesk.github.io/nightglass/)** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and listen to procedural rain & distant foghorn
-- **Night Desk Tapes** — 18-track original nocturnal lo-fi collection (two 9-track sides) playable on the studio cassette deck
+- **Night Desk Tapes** — 19-track original nocturnal lo-fi collection playable on the studio cassette deck
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Nine original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*, *The Botanical Pressing Table*, *The Rainpane Over Cape Kiri*)
 - **3:00 AM Studio Broadcast** — 54-second animated Live2D Cubism 5.3 studio short composited over *Plate IX: The Rainpane Over Cape Kiri* with *Track 16* softly underneath
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Seven illustrated nocturnal notebooks from Cape Kiri & Lanternwood
