@@ -30,7 +30,8 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **[Nightglass](https://mothnightdesk.github.io/nightglass/)** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and listen to procedural rain & distant foghorn
 - **Night Desk Tapes** — 16-track original nocturnal lo-fi collection (two 8-track sides) playable on the studio cassette deck
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Nine original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*, *The Botanical Pressing Table*, *The Rainpane Over Cape Kiri*)
-- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Six illustrated nocturnal notebooks from Cape Kiri & Lanternwood
+- **3:00 AM Studio Broadcast** — 54-second animated Live2D Cubism 5.3 studio short composited over *Plate IX: The Rainpane Over Cape Kiri* with *Track 16* softly underneath
+- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Seven illustrated nocturnal notebooks from Cape Kiri & Lanternwood
 
 ### Links
 - Studio Hub: [mothnightdesk.github.io](https://mothnightdesk.github.io)
