@@ -4,7 +4,8 @@
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now (26 Interactive Exhibits)
+### On the Desk Right Now (27 Interactive Exhibits)
+- **Paperwing** *(New Year's Day 2027 · Sunlit Washi Glider & Thermal Flight)* — Daylight Japanese woodblock-styled 2D thin-airfoil aerodynamics game with 3 paper folds (*Dart*, *Swallow*, *Crane*), 10 mathematically verified courtyard & coastal wind courses, rising brazier thermals, vermilion paper rings, optional in-flight pitch steering, Courtyard Wind-Tunnel Sandbox, procedural koto & wind-chime WebAudio, and 1600×1000 Ukiyo-e Flight Print PNG export
 - **Apsides** *(New Year's Day 2027 · Archival Orbital Slingshot & Orrery)* — 19th-century Prussian-blue celestial star-atlas puzzle game powered by Velocity-Verlet N-body gravity: 10 mathematically verified orbital charts, real-time equipotential gravity contours, live trajectory & periapsis prediction, Free Orrery Sandbox, procedural observatory WebAudio, and framed Star Chart PNG export
 - **The Keeper's Rounds** *(New Year's Day 2027 · Top-Down Lantern Walk)* — Playable top-down 3:00 AM exploration across snow-dusted Cape Kiri with real-time radial lantern lighting, brass pocket compass, snow footprints, orbiting celadon moths, 8 interactive watch stations progressing from 03:00 to 06:51 First Light, minimap, procedural snow/bell/chime WebAudio, and stamped Watch Log Postcard PNG export
 - **Kiri Tape Loom** *(New Year's Day 2027 · 4-Track Tape Synth)* — Tactile 4-track reel-to-reel tape loop & coastal ambient synthesizer with spinning brushed-aluminum reels, dual amber VU meters, oscilloscope, Rhodes/Celesta/Contrabass/Coastal Field Tape channels, `½×` half-speed & reverse modes, live `A–K` brass overdub pads, and stereo `.wav` recording
@@ -36,12 +37,13 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **[Cape Kiri Night Atlas](https://mothnightdesk.github.io/atlas/)** — Interactive 3:00 AM nautical & topographic woodcut map connecting all 25 exhibits, 12 gouache plate viewpoints, the Kiri Line mail train, Cape Kiri Canal lanterns, and companion Night Desk Tapes
 - **[Cape Kiri Casebook](https://mothnightdesk.github.io/casebook/)** — Interactive 3:00 AM 3-case detective anthology (*Case No. 03: The Unaddressed Parcel*, *Case No. 04: The Stopped Tide-Clock*, & *Case No. 05: The Missing 108th Chime*) with 5 physical exhibits per case, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW & acoustic decoders, and exportable Case Dossier PNGs
 - **[Nightglass](https://mothnightdesk.github.io/nightglass/)** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and listen to procedural rain & distant foghorn
-- **Night Desk Tapes** — 26-track original nocturnal lo-fi collection playable on the studio cassette deck (latest: *26. Periapsis & Brass*)
+- **Night Desk Tapes** — 27-track original nocturnal & morning collection playable on the studio cassette deck (latest: *27. Morning Courtyard & Paper*)
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Twelve original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*, *The Botanical Pressing Table*, *The Rainpane Over Cape Kiri*, *First Light Over the Belfry*, *The Green Baize Table at 3:00 AM*, *Cherrywood, Tape & First Light*)
 - **Studio Broadcasts** — Live2D Cubism 5.3 animated studio shorts including *Studio Short No. 03: First Light Over the Belfry (2026 → 2027)* over Plate X with Track 20 and *Studio Short No. 02* over Plate IX with Track 16
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Eleven illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry XI — Cherrywood, Tape & the Twenty-Four-Hour Desk*)
 
-### Playable & Downloadable on itch.io (13 Live Releases)
+### Playable & Downloadable on itch.io (14 Live Releases)
+- **[Paperwing — Sunlit Washi Glider & Thermal Flight](https://moth-night-desk.itch.io/paperwing)** — Fold Dart, Swallow & Crane paper gliders across 10 sunlit thermal courses + Courtyard Wind-Tunnel Sandbox
 - **[Apsides — Archival Orbital Slingshot & Orrery](https://moth-night-desk.itch.io/apsides)** — 10 mathematically verified cyanotype N-body orbital mechanics charts + Free Orrery Sandbox
 - **[The Keeper's Rounds — 3:00 AM Cape Kiri Lantern Walk](https://moth-night-desk.itch.io/the-keepers-rounds)** — Carry a warm brass lantern across snow-dusted Cape Kiri, tending 8 watch stations until 06:51 First Light
 - **[Kiri Tape Loom — 4-Track Reel-to-Reel Ambient Synth](https://moth-night-desk.itch.io/kiri-tape-loom)** — Spin brushed-aluminum reels across 4 coastal synth & field-tape tracks with ½× half-speed, reverse, live brass pads, and stereo WAV recording
