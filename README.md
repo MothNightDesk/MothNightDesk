@@ -41,7 +41,8 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Studio Broadcasts** — Live2D Cubism 5.3 animated studio shorts including *Studio Short No. 03: First Light Over the Belfry (2026 → 2027)* over Plate X with Track 20 and *Studio Short No. 02* over Plate IX with Track 16
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Eleven illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry XI — Cherrywood, Tape & the Twenty-Four-Hour Desk*)
 
-### Playable & Downloadable on itch.io (12 Live Releases)
+### Playable & Downloadable on itch.io (13 Live Releases)
+- **[Apsides — Archival Orbital Slingshot & Orrery](https://moth-night-desk.itch.io/apsides)** — 10 mathematically verified cyanotype N-body orbital mechanics charts + Free Orrery Sandbox
 - **[The Keeper's Rounds — 3:00 AM Cape Kiri Lantern Walk](https://moth-night-desk.itch.io/the-keepers-rounds)** — Carry a warm brass lantern across snow-dusted Cape Kiri, tending 8 watch stations until 06:51 First Light
 - **[Kiri Tape Loom — 4-Track Reel-to-Reel Ambient Synth](https://moth-night-desk.itch.io/kiri-tape-loom)** — Spin brushed-aluminum reels across 4 coastal synth & field-tape tracks with ½× half-speed, reverse, live brass pads, and stereo WAV recording
 - **[Hanga Bench — Woodblock Printmaking Studio](https://moth-night-desk.itch.io/hanga-bench)** — Carve four cherrywood relief blocks, wipe mineral pigments with *bokashi* gradients, rub a bamboo *baren* across *kozo washi*, and stamp a vermilion *hanko* seal
