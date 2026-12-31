@@ -35,7 +35,7 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Night Desk Tapes** — 22-track original nocturnal lo-fi collection playable on the studio cassette deck (latest: *22. Cape Kiri in Miniature*)
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Eleven original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*, *The Botanical Pressing Table*, *The Rainpane Over Cape Kiri*, *First Light Over the Belfry*, *The Green Baize Table at 3:00 AM*)
 - **Studio Broadcasts** — Live2D Cubism 5.3 animated studio shorts including *Studio Short No. 03: First Light Over the Belfry (2026 → 2027)* over Plate X with Track 20 and *Studio Short No. 02* over Plate IX with Track 16
-- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Nine illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry IX — First Light Over the Belfry*)
+- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Ten illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry X — The Emerald Table & The Turning Headland*)
 
 ### Playable & Downloadable on itch.io (9 Live Releases)
 - **[Kiri Isle — 3D Cape Kiri Miniature Diorama](https://moth-night-desk.itch.io/kiri-isle)** — Orbitable pure-WebGL 3D miniature of Cape Kiri from 03:00 midnight to First Sunrise of 2027
