@@ -4,7 +4,8 @@
 
 Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.github.io)**
 
-### On the Desk Right Now (20 Interactive Exhibits)
+### On the Desk Right Now (21 Interactive Exhibits)
+- **Lantern Watch** *(2027 Opening Exhibit)* — 3:00 AM tactical 44-card solitaire on emerald baize with bespoke woodcut SVG art (*Sea Gales*, *Shoal Reefs*, *Brass Lenses*, *Moth Tea*), diminishing-lens shielding, Daily Watch seeds, Undo, WebAudio foley, and stamped Watch Record Postcard PNG export
 - **Hatsuhinode** — New Year's Dawn interactive coastal observatory overlooking Cape Kiri Strait — scrub or flow continuously from 03:00 starlight to the 06:51 JST First Sunrise of 2027, release wish-lanterns or seabirds, cast gold tide-ripples, draw an original Cape Kiri *omikuji* fortune slip, sound the *Hatsuhinode-Maru* ferry horn, and export a stamped 2027 Postcard PNG
 - **Kiri Bell** — New Year's Eve *Joya no Kane* cliffside bronze *bonshō* belfry overlooking Cape Kiri Strait — pull back the cedar striker beam for authentic slow-beating *unari* resonance, release 108 rising sky lanterns toward First Light of 2027, switch between 4 bell tunings, and export a stamped Bell Postcard PNG
 - **Kiri Box** — 3:00 AM 15-tine brass-comb & punched paper-strip music box with a tactile hand-crank, clockwork auto-scroll, 4 Cape Kiri rolls, 4 interchangeable scales, procedural steel-tine synthesis, and archival strip PNG export
@@ -30,12 +31,13 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **[Cape Kiri Night Atlas](https://mothnightdesk.github.io/atlas/)** — Interactive 3:00 AM nautical & topographic woodcut map connecting all 20 exhibits, 10 gouache plate viewpoints, the Kiri Line mail train, Cape Kiri Canal lanterns, and companion Night Desk Tapes
 - **[Cape Kiri Casebook](https://mothnightdesk.github.io/casebook/)** — Interactive 3:00 AM 3-case detective anthology (*Case No. 03: The Unaddressed Parcel*, *Case No. 04: The Stopped Tide-Clock*, & *Case No. 05: The Missing 108th Chime*) with 5 physical exhibits per case, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW & acoustic decoders, and exportable Case Dossier PNGs
 - **[Nightglass](https://mothnightdesk.github.io/nightglass/)** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and listen to procedural rain & distant foghorn
-- **Night Desk Tapes** — 20-track original nocturnal lo-fi collection playable on the studio cassette deck
+- **Night Desk Tapes** — 21-track original nocturnal lo-fi collection playable on the studio cassette deck (latest: *21. Green Baize & Brass Lens*)
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Ten original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*, *The Botanical Pressing Table*, *The Rainpane Over Cape Kiri*, *First Light Over the Belfry*)
-- **3:00 AM Studio Broadcast** — 54-second animated Live2D Cubism 5.3 studio short composited over *Plate IX: The Rainpane Over Cape Kiri* with *Track 16* softly underneath
+- **Studio Broadcasts** — Live2D Cubism 5.3 animated studio shorts including *Studio Short No. 03: First Light Over the Belfry (2026 → 2027)* over Plate X with Track 20 and *Studio Short No. 02* over Plate IX with Track 16
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Nine illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry IX — First Light Over the Belfry*)
 
-### Playable & Downloadable on itch.io
+### Playable & Downloadable on itch.io (8 Live Releases)
+- **[Lantern Watch — 3:00 AM Cape Kiri Solitaire](https://moth-night-desk.itch.io/lantern-watch)** — 44-card tactical nocturnal solitaire on emerald baize with Daily Seeds & Postcard export
 - **[Night Desk Tapes — Complete 2026 Collection](https://moth-night-desk.itch.io/night-desk-tapes)** — All 20 original 3:00 AM lo-fi & coastal ambience tracks (Vol. 1 + Vol. 2, CC-BY 4.0)
 - **[Hatsuhinode — First Sunrise Over Cape Kiri](https://moth-night-desk.itch.io/hatsuhinode)** — New Year's Dawn 2027 observatory & Omikuji drawer
 - **[Kiri Bell — Joya no Kane](https://moth-night-desk.itch.io/kiri-bell)** — 108-chime New Year's Eve cliffside bronze *bonshō* belfry
