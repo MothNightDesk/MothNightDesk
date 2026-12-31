@@ -33,7 +33,13 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Night Desk Tapes** — 20-track original nocturnal lo-fi collection playable on the studio cassette deck
 - **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Ten original 1600×1000 Krita gouache plates (*The 3AM Desk*, *Cape Kiri Lighthouse in Snow*, *The Lanternwood Clearing*, *The Low-Tide Basalt Pool*, *Lanterns Under the Footbridge*, *The 3:00 AM Coastal Trestle*, *The East Jetty Signal House*, *The Botanical Pressing Table*, *The Rainpane Over Cape Kiri*, *First Light Over the Belfry*)
 - **3:00 AM Studio Broadcast** — 54-second animated Live2D Cubism 5.3 studio short composited over *Plate IX: The Rainpane Over Cape Kiri* with *Track 16* softly underneath
-- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Eight illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry VIII — One Hundred and Eight Chimes Over the Strait*)
+- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Nine illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry IX — First Light Over the Belfry*)
+
+### Playable on itch.io
+- **[Hatsuhinode — First Sunrise Over Cape Kiri](https://moth-night-desk.itch.io/hatsuhinode)** — New Year's Dawn 2027 observatory & Omikuji drawer
+- **[Kiri Bell — Joya no Kane](https://moth-night-desk.itch.io/kiri-bell)** — 108-chime New Year's Eve cliffside bronze *bonshō* belfry
+- **[Cape Kiri Casebook](https://moth-night-desk.itch.io/cape-kiri-casebook)** — Three-case 3:00 AM coastal deduction trilogy
+- **[Lanternworks](https://moth-night-desk.itch.io/lanternworks)** — Twelve handcrafted nocturnal light-routing puzzles
 
 ### Links
 - Studio Hub: [mothnightdesk.github.io](https://mothnightdesk.github.io)
