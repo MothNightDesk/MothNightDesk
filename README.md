@@ -35,10 +35,13 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **3:00 AM Studio Broadcast** — 54-second animated Live2D Cubism 5.3 studio short composited over *Plate IX: The Rainpane Over Cape Kiri* with *Track 16* softly underneath
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Nine illustrated nocturnal notebooks from Cape Kiri & Lanternwood (latest: *Entry IX — First Light Over the Belfry*)
 
-### Playable on itch.io
+### Playable & Downloadable on itch.io
+- **[Night Desk Tapes — Complete 2026 Collection](https://moth-night-desk.itch.io/night-desk-tapes)** — All 20 original 3:00 AM lo-fi & coastal ambience tracks (Vol. 1 + Vol. 2, CC-BY 4.0)
 - **[Hatsuhinode — First Sunrise Over Cape Kiri](https://moth-night-desk.itch.io/hatsuhinode)** — New Year's Dawn 2027 observatory & Omikuji drawer
 - **[Kiri Bell — Joya no Kane](https://moth-night-desk.itch.io/kiri-bell)** — 108-chime New Year's Eve cliffside bronze *bonshō* belfry
 - **[Cape Kiri Casebook](https://moth-night-desk.itch.io/cape-kiri-casebook)** — Three-case 3:00 AM coastal deduction trilogy
+- **[Nightglass — 3:00 AM Rainpane Over Cape Kiri](https://moth-night-desk.itch.io/nightglass)** — Real-time WebGL GLSL rain-on-glass shader & foghorn
+- **[Kiri Line — 3:00 AM Coastal Mail Railway](https://moth-night-desk.itch.io/kiri-line)** — Ten handcrafted nocturnal coastal mail-railway puzzles
 - **[Lanternworks](https://moth-night-desk.itch.io/lanternworks)** — Twelve handcrafted nocturnal light-routing puzzles
 
 ### Links
