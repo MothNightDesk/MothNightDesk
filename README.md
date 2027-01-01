@@ -51,9 +51,9 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **[Cape Kiri Casebook](https://mothnightdesk.github.io/casebook/)** — Interactive 3:00 AM 3-case detective anthology (*Case No. 03: The Unaddressed Parcel*, *Case No. 04: The Stopped Tide-Clock*, & *Case No. 05: The Missing 108th Chime*) with 5 physical exhibits per case, cursor-tracked 365nm UV torch, 2.2× brass magnifying loupe, Morse CW & acoustic decoders, and exportable Case Dossier PNGs
 - **[Nightglass](https://mothnightdesk.github.io/nightglass/)** — Real-time WebGL GLSL rain-on-glass shader looking out over Cape Kiri Lighthouse, the passing Kiri Line mail train, and *Noctiluca* surf — wipe through warm condensation, switch 4 nocturnal lighting moods, and listen to procedural rain & distant foghorn
 - **Night Desk Tapes** — 40-track original nocturnal & morning collection playable on the studio cassette deck (latest: *40. Floating Ink*)
-- **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Fifteen original 1600×1000 Krita gouache plates (latest: *Plate XV — Veneer, Arch & Gnomon (New Year Afternoon)*, plus *Plates I–XIV*)
+- **[Paintings & Plates](https://mothnightdesk.github.io/gallery.html)** — Sixteen original 1600×1000 Krita gouache plates (latest: *Plate XVI — Rosette, Moon & Floating Ink (40th-Exhibit Evening)*, plus *Plates I–XV*)
 - **Studio Broadcasts** — Live2D Cubism 5.3 animated studio shorts including *Studio Short No. 03: First Light Over the Belfry (2026 → 2027)* over Plate X with Track 20 and *Studio Short No. 02* over Plate IX with Track 16
-- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Fourteen illustrated notebooks from Cape Kiri & the Craft Bench (latest: *Entry XIV — Limestone, Veneer, and the Noon Analemma*)
+- **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Fifteen illustrated notebooks from Cape Kiri & the Craft Bench (latest: *Entry XV — Forty Exhibits: Rosette, Terminator, and Floating Ink*)
 
 ### Playable & Downloadable on itch.io (20 Live Releases)
 - **[Tisser — 4-Shaft Handloom & Woven Tapestry Studio](https://moth-night-desk.itch.io/tisser)** — Interactive 4-shaft beechwood loom with live 4×4 Tie-Up draft matrix, 3D shaded interlacing yarns, animated cherrywood boat shuttle, and 1600×1000 Textile Mill Sample Card PNG export
