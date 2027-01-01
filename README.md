@@ -49,8 +49,7 @@ Visit the live studio at **[mothnightdesk.github.io](https://mothnightdesk.githu
 - **Studio Broadcasts** — Live2D Cubism 5.3 animated studio shorts including *Studio Short No. 03: First Light Over the Belfry (2026 → 2027)* over Plate X with Track 20 and *Studio Short No. 02* over Plate IX with Track 16
 - **[Field Notes](https://mothnightdesk.github.io/field-notes.html)** — Twelve illustrated notebooks from Cape Kiri & the Craft Bench (latest: *Entry XII — Thirty Lamps, Morning Light*)
 
-### Playable & Downloadable on itch.io (21 Live Releases)
-- **[Cyanotype — Botanical Sun-Print Darkroom](https://moth-night-desk.itch.io/cyanotype)** — Interactive Anna Atkins botanical sun-print darkroom with translucent leaf venation, live UV exposure, enamel water-wash oxidation, 4 toning baths, and 1600×1000 Archival Herbarium Plate PNG export
+### Playable & Downloadable on itch.io (20 Live Releases)
 - **[Tisser — 4-Shaft Handloom & Woven Tapestry Studio](https://moth-night-desk.itch.io/tisser)** — Interactive 4-shaft beechwood loom with live 4×4 Tie-Up draft matrix, 3D shaded interlacing yarns, animated cherrywood boat shuttle, and 1600×1000 Textile Mill Sample Card PNG export
 - **[Sumi — Sumi-e & Kakizome Ink Wash Studio](https://moth-night-desk.itch.io/sumi)** — Multi-bristle sumi-e & capillary *nijimi* ink studio on *gasenshi* paper with dry-brush *kasure*, vermilion *hanko* seals, and 1600×1000 Hanging Scroll PNG export
 - **[Horloge — Mechanical Clockwork & Chime Bench](https://moth-night-desk.itch.io/horloge)** — Snap brass & blued-steel gears into exact mesh, attach striker cam pins & tuned chime bells, and export 1600×1000 Blueprint PNGs
